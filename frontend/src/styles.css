@@ -613,14 +613,14 @@ button {
 .q-row {
   width: 100%;
   border: 0;
-  border-bottom: 1px solid var(--line);
+  border-bottom: 1px solid #e2e8f0;
   background: #f6fef9;
-  box-shadow: inset 3px 0 0 #16a34a;
-  padding: 8px 14px;
+  box-shadow: inset 4px 0 0 #16a34a;
+  padding: 10px 14px;
   text-align: left;
   display: flex;
   flex-direction: column;
-  gap: 2px;
+  gap: 4px;
 }
 
 .q-row:hover {
@@ -651,9 +651,9 @@ button {
 }
 
 .q-row .vname {
-  font-weight: 600;
-  font-size: 12.5px;
-  color: var(--ink);
+  font-weight: 700;
+  font-size: 13px;
+  color: #0f172a;
   display: flex;
   align-items: center;
   gap: 7px;
@@ -706,8 +706,8 @@ button {
 }
 
 .q-row .r2 {
-  font-size: 11px;
-  color: var(--muted);
+  font-size: 11.5px;
+  color: #475569;
   padding-left: 47px;
   white-space: nowrap;
   overflow: hidden;

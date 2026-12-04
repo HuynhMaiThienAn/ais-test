@@ -140,11 +140,11 @@ export const MapStage: React.FC<MapStageProps> = ({
       const dotCol = p.status === 'Congested' ? '#dc2626' : p.status === 'Busy' ? '#d97706' : '#16a34a';
       const icon = L.divIcon({
         className: '',
-        html: `<div class="port-pin"><span class="p-dot" style="background:${dotCol}"></span><span class="p-code">${p.code}</span><span>${p.short}</span><span class="mono">(${p.total})</span></div>`,
+        html: `<div class="port-pin"><span class="p-dot" style="background:${dotCol}"></span><span>${p.short}</span><span class="mono">(${p.total})</span></div>`,
       });
       L.marker(p.center, { icon })
         .bindTooltip(
-          `<strong>${p.code} · ${p.name}</strong> · ${p.status}<br/>${p.berthed} berthed · ${p.inbound} in · ${p.anchored} anchored · ${p.wait8} ≥8h`
+          `<strong>${p.name}</strong> · ${p.status}<br/>${p.berthed} berthed · ${p.inbound} in · ${p.anchored} anchored · ${p.wait8} ≥8h`
         )
         .on('click', () => onSelectPort(p.name))
         .addTo(grp);

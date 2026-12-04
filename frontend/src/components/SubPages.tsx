@@ -78,7 +78,7 @@ export const PortBoardPage: React.FC<{
         <select className="clean" value={zone} onChange={(e) => setZone(e.target.value)}>
           {zones.map((z) => (
             <option key={z.code} value={z.name}>
-              {z.code} · {z.name}
+              {z.name}
             </option>
           ))}
         </select>

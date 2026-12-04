@@ -156,9 +156,7 @@ export const VesselDrawer: React.FC<VesselDrawerProps> = ({
               <button className="btn-ghost" style={{ marginBottom: 10 }} onClick={() => onSelectPort(null)}>
                 ← All Ports
               </button>
-              <div style={{ fontWeight: 700, fontSize: 15 }}>
-                {activePort.code} · {activePort.name}
-              </div>
+              <div style={{ fontWeight: 700, fontSize: 15 }}>{activePort.name}</div>
               <div style={{ fontSize: 11.5, color: 'var(--muted)', margin: '4px 0 10px' }}>
                 {activePort.terminals.join(' · ')}
               </div>
@@ -189,10 +187,9 @@ export const VesselDrawer: React.FC<VesselDrawerProps> = ({
                     style={{ borderRadius: 6, marginBottom: 4 }}
                   >
                     <span className="vname">
-                      <span className="idx-pill">{v.code}</span>
                       {v.flag.emoji} {v.name}
                     </span>
-                    <span className="r2">{v.hint}</span>
+                    <span className="r2" style={{ paddingLeft: 0 }}>{v.hint}</span>
                   </button>
                 );
               })}
@@ -208,16 +205,13 @@ export const VesselDrawer: React.FC<VesselDrawerProps> = ({
                   onClick={() => onSelectPort(p.name)}
                 >
                   <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', width: '100%' }}>
-                    <span className="vname">
-                      <span className="idx-pill">{p.code}</span>
-                      {p.name}
-                    </span>
+                    <span className="vname">{p.name}</span>
                     <span className={`status-chip ${chip}`}>
                       {p.status} ({p.total})
                     </span>
                   </div>
-                  <div style={{ fontSize: 11, color: 'var(--muted)', marginTop: 3 }}>{p.terminals.join(' · ')}</div>
-                  <div className="mono" style={{ fontSize: 11, color: '#334155', marginTop: 3 }}>
+                  <div style={{ fontSize: 11.5, color: '#475569', marginTop: 3 }}>{p.terminals.join(' · ')}</div>
+                  <div className="mono" style={{ fontSize: 11.5, color: '#1e293b', marginTop: 3 }}>
                     {p.berthed} berthed · {p.inbound} in · {p.wait8} ≥8h · med {p.medWait}h
                   </div>
                 </button>

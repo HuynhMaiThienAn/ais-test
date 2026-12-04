@@ -525,7 +525,7 @@ export const App: React.FC = () => {
                       <option value="all">All Ports &amp; Zones</option>
                       {zones.map((z) => (
                         <option key={z.code} value={z.name}>
-                          {z.code} · {z.name}
+                          {z.name}
                         </option>
                       ))}
                     </select>
