@@ -73,6 +73,8 @@ export const App: React.FC = () => {
   const [apiOnline, setApiOnline] = useState(true);
   const [apiStat, setApiStat] = useState({ label: 'BFF INIT', ms: 0, calls: 0 });
   const focusSeqRef = useRef(0);
+  const liveInFlightRef = useRef(false);
+  const liveCtrlRef = useRef<AbortController | null>(null);
 
   const recordApi = useCallback((label: string, ms: number) => {
     setApiStat((prev) => ({ label, ms, calls: prev.calls + 1 }));
@@ -133,18 +135,30 @@ export const App: React.FC = () => {
     return () => window.clearInterval(id);
   }, [playing, page, rate, maxMin, apiOnline]);
 
-  // 3. Poll /api/v1/live-frame from FastAPI BFF
+  // 3. Cancel any in-flight live-frame ONLY when date, filters, or page changes
   useEffect(() => {
-    if (!apiOnline || page === 'history') return;
+    liveCtrlRef.current?.abort();
+    liveInFlightRef.current = false;
+  }, [selectedDate, filters, page]);
+
+  // 4. Poll /api/v1/live-frame without aborting on slow network responses
+  useEffect(() => {
+    if (!apiOnline || page === 'history' || liveInFlightRef.current) return;
     const ctrl = new AbortController();
+    liveCtrlRef.current = ctrl;
+    liveInFlightRef.current = true;
     bffApi
       .liveFrame(tMin, selectedDate, filters, ctrl.signal)
       .then(({ data, ms }) => {
         setLiveData(data);
         recordApi('BFF LIVE', ms);
       })
-      .catch(() => {});
-    return () => ctrl.abort();
+      .catch(() => {})
+      .finally(() => {
+        if (liveCtrlRef.current === ctrl) {
+          liveInFlightRef.current = false;
+        }
+      });
   }, [tMin, selectedDate, filters, page, apiOnline, recordApi]);
 
   // 4. Fetch /api/v1/history/paths when on History tab

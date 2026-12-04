@@ -124,6 +124,7 @@ export const VesselDrawer: React.FC<VesselDrawerProps> = ({
                 }
               }
               const toneCls = v.tone === 'crit' ? 'tone-crit' : v.tone === 'warn' ? 'tone-warn' : '';
+              const isMoving = Boolean(v.pos && v.pos.moving);
               return (
                 <React.Fragment key={v.id}>
                   {header}
@@ -131,9 +132,14 @@ export const VesselDrawer: React.FC<VesselDrawerProps> = ({
                     className={`q-row ${toneCls} ${selectedId === v.id ? 'active' : ''}`}
                     onClick={() => onSelectVessel(v.id)}
                   >
-                    <span className="vname">{v.name}</span>
+                    <div className="q-row-top">
+                      <span className="vname">{v.name}</span>
+                      <span className={`ship-stat-badge ${isMoving ? 'moving' : 'idle'}`}>
+                        {isMoving && v.pos ? `${v.pos.sog} kn` : `Idle ${v.anchH}h`}
+                      </span>
+                    </div>
                     <span className="r2" style={{ paddingLeft: 0 }}>
-                      {v.flag.emoji} {v.zone} · {v.hint}
+                      {v.flag.emoji} {v.zone}
                     </span>
                   </button>
                 </React.Fragment>
