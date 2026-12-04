@@ -326,7 +326,7 @@ export const MapStage: React.FC<MapStageProps> = ({
       const isSel = selectedId === v.id;
 
       ctx.save();
-      ctx.fillStyle = pos.moving ? '#0284c7' : v.dotColor;
+      ctx.fillStyle = pos.moving ? '#16a34a' : '#dc2626';
       ctx.strokeStyle = '#ffffff';
       ctx.lineWidth = isSel ? 2.2 : 1.1;
 

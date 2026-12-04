@@ -219,10 +219,11 @@ class PcsBffService:
 
     def serialize_fleet_item(self, v: VesselRecord, pos: dict[str, Any] | None) -> dict[str, Any]:
         fl = flag_info(v.mmsi)
-        tone = "crit" if v.anch_h >= 48 else ("warn" if v.anch_h >= 8 else "ok")
-        dot_color = "#dc2626" if v.anch_h >= 48 else ("#d97706" if v.anch_h >= 8 else "#16a34a")
+        is_moving = bool(pos and pos["moving"])
+        tone = "ok" if is_moving else "crit"
+        dot_color = "#16a34a" if is_moving else "#dc2626"
         if pos:
-            hint = f"Moving · {pos['sog']:.1f} kn" if pos["moving"] else f"Idle · {v.anch_h}h"
+            hint = f"Moving · {pos['sog']:.1f} kn" if is_moving else f"Idle · {v.anch_h}h"
         else:
             hint = f"Idle · {v.anch_h}h"
         return {
@@ -362,16 +363,16 @@ class PcsBffService:
         counts = {
             "all": len(base),
             "in": sum(1 for v, _ in base if v.dir == "in"),
-            "wait8": sum(1 for v, _ in base if v.anch_h >= 8),
-            "wait48": sum(1 for v, _ in base if v.anch_h >= 48),
+            "wait8": sum(1 for _, p in base if p["moving"]),
+            "wait48": sum(1 for _, p in base if not p["moving"]),
         }
 
         filtered = [
             (v, p) for v, p in base
             if (filt == "all")
             or (filt == "in" and v.dir == "in")
-            or (filt == "wait8" and v.anch_h >= 8)
-            or (filt == "wait48" and v.anch_h >= 48)
+            or (filt == "wait8" and p["moving"])
+            or (filt == "wait48" and not p["moving"])
         ]
 
         if sort_by == "az":

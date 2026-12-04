@@ -438,7 +438,7 @@ export const App: React.FC = () => {
                             </option>
                           ))}
                         </select>
-                        <span>–</span>
+                        <span>-</span>
                         <select
                           className="clean mono"
                           style={{ padding: '2px 6px', fontSize: 11 }}

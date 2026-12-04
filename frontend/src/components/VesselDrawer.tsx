@@ -54,7 +54,7 @@ export const VesselDrawer: React.FC<VesselDrawerProps> = ({
             <div className="search-box">
               <input
                 type="text"
-                placeholder="Search #001, vessel name, MMSI, IMO, port..."
+                placeholder="Search vessel name, MMSI, IMO, port..."
                 value={filters.search}
                 onChange={(e) => onFilterChange({ search: e.target.value })}
               />
@@ -73,22 +73,16 @@ export const VesselDrawer: React.FC<VesselDrawerProps> = ({
                 All ({counts.all})
               </button>
               <button
-                className={`t-pill ${filters.filt === 'in' ? 'active' : ''}`}
-                onClick={() => onFilterChange({ filt: 'in' })}
-              >
-                In ({counts.in})
-              </button>
-              <button
                 className={`t-pill ${filters.filt === 'wait8' ? 'active' : ''}`}
                 onClick={() => onFilterChange({ filt: 'wait8' })}
               >
-                ≥8h ({counts.wait8})
+                Moving ({counts.wait8})
               </button>
               <button
                 className={`t-pill ${filters.filt === 'wait48' ? 'active' : ''}`}
                 onClick={() => onFilterChange({ filt: 'wait48' })}
               >
-                ≥48h ({counts.wait48})
+                Idle ({counts.wait48})
               </button>
             </div>
 
@@ -97,9 +91,9 @@ export const VesselDrawer: React.FC<VesselDrawerProps> = ({
               <div className="sort-btns">
                 {(
                   [
-                    ['id', '# No.'],
-                    ['az', 'A–Z'],
-                    ['wait', 'Wait'],
+                    ['id', 'Default'],
+                    ['az', 'A-Z'],
+                    ['wait', 'Idle'],
                     ['speed', 'Speed'],
                   ] as const
                 ).map(([k, lbl]) => (
@@ -137,11 +131,8 @@ export const VesselDrawer: React.FC<VesselDrawerProps> = ({
                     className={`q-row ${toneCls} ${selectedId === v.id ? 'active' : ''}`}
                     onClick={() => onSelectVessel(v.id)}
                   >
-                    <span className="vname">
-                      <span className="idx-pill">{v.code}</span>
-                      {v.name}
-                    </span>
-                    <span className="r2">
+                    <span className="vname">{v.name}</span>
+                    <span className="r2" style={{ paddingLeft: 0 }}>
                       {v.flag.emoji} {v.zone} · {v.hint}
                     </span>
                   </button>

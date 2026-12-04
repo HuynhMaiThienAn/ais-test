@@ -24,13 +24,7 @@ export const ShipInfoCard: React.FC<ShipInfoCardProps> = ({
   const latLon = pos
     ? `${pos.lat.toFixed(4)}, ${pos.lon.toFixed(4)}`
     : `${vessel.lastLatLon[0].toFixed(4)}, ${vessel.lastLatLon[1].toFixed(4)}`;
-  const statusColor = isMoving
-    ? 'var(--teal)'
-    : vessel.anchH >= 48
-    ? 'var(--crit)'
-    : vessel.anchH >= 8
-    ? 'var(--warn)'
-    : 'var(--ok)';
+  const statusColor = isMoving ? 'var(--ok)' : 'var(--crit)';
 
   return (
     <aside className="ship-card">
@@ -43,7 +37,7 @@ export const ShipInfoCard: React.FC<ShipInfoCardProps> = ({
             </span>
           </div>
           <div className="sc-sub">
-            {vessel.code} · {vessel.cargoLabel}
+            {vessel.cargoLabel}
             {vessel.loa ? ` · ${vessel.loa}×${vessel.beam || '?'}m` : ''}
           </div>
         </div>
@@ -59,7 +53,7 @@ export const ShipInfoCard: React.FC<ShipInfoCardProps> = ({
         </div>
         <div className="sc-cell">
           <div className="k">IMO</div>
-          <div className="v mono">{vessel.imo || '—'}</div>
+          <div className="v mono">{vessel.imo || '-'}</div>
         </div>
         <div className="sc-cell">
           <div className="k">Port / Zone</div>
