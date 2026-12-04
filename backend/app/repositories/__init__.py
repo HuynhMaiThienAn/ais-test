@@ -12,12 +12,12 @@ from ..config import (
     SUPABASE_DB_USER,
 )
 from .base import PcsRepository
-from .parquet_repo import ParquetPcsRepository
-from .supabase_repo import SupabasePcsRepository
 
 
 def load_repository() -> PcsRepository:
     if DATA_SOURCE == "supabase" and SUPABASE_DB_HOST and SUPABASE_DB_PASS:
+        from .supabase_repo import SupabasePcsRepository
+
         return SupabasePcsRepository(
             host=SUPABASE_DB_HOST,
             port=SUPABASE_DB_PORT,
@@ -26,4 +26,6 @@ def load_repository() -> PcsRepository:
             password=SUPABASE_DB_PASS,
             fallback_dir=DATA_DIR,
         )
+    from .parquet_repo import ParquetPcsRepository
+
     return ParquetPcsRepository(DATA_DIR)

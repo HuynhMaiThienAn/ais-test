@@ -7,9 +7,6 @@ from datetime import datetime, timezone
 from statistics import median
 from typing import Any
 
-from shapely.geometry import MultiPolygon, Point, Polygon
-from shapely.prepared import prep
-
 from ..repositories.base import PcsRepository, VesselRecord
 
 MID_FLAGS: dict[str, tuple[str, str, str]] = {
@@ -76,19 +73,28 @@ def bearing_rad(a_lat: float, a_lon: float, b_lat: float, b_lon: float) -> float
     )
 
 
+def _point_in_ring(lat: float, lon: float, ring: list[list[float]]) -> bool:
+    inside = False
+    n = len(ring)
+    j = n - 1
+    for i in range(n):
+        yi, xi = ring[i][0], ring[i][1]
+        yj, xj = ring[j][0], ring[j][1]
+        if ((yi > lat) != (yj > lat)) and (lon < (xj - xi) * (lat - yi) / ((yj - yi) or 1e-12) + xi):
+            inside = not inside
+        j = i
+    return inside
+
+
 class PcsBffService:
     def __init__(self, repo: PcsRepository) -> None:
         self.repo = repo
         self.zone_by_name = {z["name"]: z for z in repo.zones}
-
-        self.prepped_zones: list[tuple[str, Any]] = []
+        self._zone_polys: list[tuple[str, list[list[list[float]]]]] = []
         for z in repo.zones:
             poly = z["poly"]
-            if poly and isinstance(poly[0][0], (list, tuple)):
-                geom = MultiPolygon([Polygon([(p[1], p[0]) for p in ring]) for ring in poly])
-            else:
-                geom = Polygon([(p[1], p[0]) for p in poly])
-            self.prepped_zones.append((z["name"], prep(geom)))
+            rings = poly if (poly and isinstance(poly[0][0], (list, tuple))) else [poly]
+            self._zone_polys.append((z["name"], rings))
 
     def resolve_date(self, date_str: str | None) -> tuple[str, dict[str, Any], list[VesselRecord]]:
         d = date_str if (date_str and date_str in self.repo.date_info) else self.repo.default_date
@@ -115,10 +121,10 @@ class PcsBffService:
         return {"utc": u, "local": l}
 
     def zone_at_latlon(self, lat: float, lon: float) -> str | None:
-        pt = Point(lon, lat)
-        for name, pg in self.prepped_zones:
-            if pg.contains(pt):
-                return name
+        for name, rings in self._zone_polys:
+            for ring in rings:
+                if _point_in_ring(lat, lon, ring):
+                    return name
         return None
 
     def interp_track_at(self, v: VesselRecord, t_min: float) -> dict[str, Any] | None:
