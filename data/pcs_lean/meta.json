@@ -1,0 +1,1716 @@
+{
+  "defaultDate": "2026-11-09",
+  "date": "2026-11-09",
+  "period": "170 Days (2026-05-12 \u2192 2026-11-10)",
+  "durationMin": 1440,
+  "baseUtcSec": 1794182400,
+  "peakMin": 731,
+  "peakCount": 230,
+  "vessels": 2743,
+  "portCalls": 49089,
+  "trackPoints": 2708138,
+  "atons": 49,
+  "zones": 7,
+  "availableDates": [
+    {
+      "date": "2026-05-12",
+      "baseUtcSec": 1778544000,
+      "durationMin": 1440,
+      "peakMin": 556,
+      "peakCount": 238,
+      "calls": 318,
+      "wait8": 42,
+      "wait48": 0
+    },
+    {
+      "date": "2026-05-13",
+      "baseUtcSec": 1778630400,
+      "durationMin": 1440,
+      "peakMin": 774,
+      "peakCount": 222,
+      "calls": 296,
+      "wait8": 56,
+      "wait48": 0
+    },
+    {
+      "date": "2026-05-14",
+      "baseUtcSec": 1778716800,
+      "durationMin": 1440,
+      "peakMin": 849,
+      "peakCount": 235,
+      "calls": 323,
+      "wait8": 62,
+      "wait48": 11
+    },
+    {
+      "date": "2026-05-15",
+      "baseUtcSec": 1778803200,
+      "durationMin": 1440,
+      "peakMin": 157,
+      "peakCount": 234,
+      "calls": 280,
+      "wait8": 60,
+      "wait48": 10
+    },
+    {
+      "date": "2026-05-16",
+      "baseUtcSec": 1778889600,
+      "durationMin": 1440,
+      "peakMin": 270,
+      "peakCount": 227,
+      "calls": 298,
+      "wait8": 69,
+      "wait48": 14
+    },
+    {
+      "date": "2026-05-17",
+      "baseUtcSec": 1778976000,
+      "durationMin": 1440,
+      "peakMin": 206,
+      "peakCount": 215,
+      "calls": 289,
+      "wait8": 73,
+      "wait48": 19
+    },
+    {
+      "date": "2026-05-18",
+      "baseUtcSec": 1779062400,
+      "durationMin": 1440,
+      "peakMin": 1032,
+      "peakCount": 195,
+      "calls": 271,
+      "wait8": 70,
+      "wait48": 21
+    },
+    {
+      "date": "2026-05-19",
+      "baseUtcSec": 1779148800,
+      "durationMin": 1440,
+      "peakMin": 256,
+      "peakCount": 210,
+      "calls": 284,
+      "wait8": 87,
+      "wait48": 22
+    },
+    {
+      "date": "2026-05-20",
+      "baseUtcSec": 1779235200,
+      "durationMin": 1440,
+      "peakMin": 363,
+      "peakCount": 221,
+      "calls": 298,
+      "wait8": 92,
+      "wait48": 29
+    },
+    {
+      "date": "2026-05-21",
+      "baseUtcSec": 1779321600,
+      "durationMin": 1440,
+      "peakMin": 216,
+      "peakCount": 215,
+      "calls": 307,
+      "wait8": 89,
+      "wait48": 27
+    },
+    {
+      "date": "2026-05-22",
+      "baseUtcSec": 1779408000,
+      "durationMin": 1440,
+      "peakMin": 277,
+      "peakCount": 206,
+      "calls": 285,
+      "wait8": 74,
+      "wait48": 27
+    },
+    {
+      "date": "2026-05-23",
+      "baseUtcSec": 1779494400,
+      "durationMin": 1440,
+      "peakMin": 350,
+      "peakCount": 214,
+      "calls": 286,
+      "wait8": 76,
+      "wait48": 35
+    },
+    {
+      "date": "2026-05-24",
+      "baseUtcSec": 1779580800,
+      "durationMin": 1440,
+      "peakMin": 464,
+      "peakCount": 199,
+      "calls": 262,
+      "wait8": 75,
+      "wait48": 31
+    },
+    {
+      "date": "2026-05-25",
+      "baseUtcSec": 1779667200,
+      "durationMin": 1440,
+      "peakMin": 1325,
+      "peakCount": 191,
+      "calls": 265,
+      "wait8": 77,
+      "wait48": 35
+    },
+    {
+      "date": "2026-05-26",
+      "baseUtcSec": 1779753600,
+      "durationMin": 1440,
+      "peakMin": 444,
+      "peakCount": 200,
+      "calls": 280,
+      "wait8": 82,
+      "wait48": 29
+    },
+    {
+      "date": "2026-05-27",
+      "baseUtcSec": 1779840000,
+      "durationMin": 1440,
+      "peakMin": 535,
+      "peakCount": 191,
+      "calls": 281,
+      "wait8": 88,
+      "wait48": 28
+    },
+    {
+      "date": "2026-05-28",
+      "baseUtcSec": 1779926400,
+      "durationMin": 1440,
+      "peakMin": 463,
+      "peakCount": 191,
+      "calls": 271,
+      "wait8": 87,
+      "wait48": 29
+    },
+    {
+      "date": "2026-05-29",
+      "baseUtcSec": 1780012800,
+      "durationMin": 1440,
+      "peakMin": 320,
+      "peakCount": 202,
+      "calls": 278,
+      "wait8": 97,
+      "wait48": 33
+    },
+    {
+      "date": "2026-05-30",
+      "baseUtcSec": 1780099200,
+      "durationMin": 1440,
+      "peakMin": 400,
+      "peakCount": 213,
+      "calls": 290,
+      "wait8": 104,
+      "wait48": 45
+    },
+    {
+      "date": "2026-05-31",
+      "baseUtcSec": 1780185600,
+      "durationMin": 1440,
+      "peakMin": 347,
+      "peakCount": 199,
+      "calls": 283,
+      "wait8": 105,
+      "wait48": 46
+    },
+    {
+      "date": "2026-06-01",
+      "baseUtcSec": 1780272000,
+      "durationMin": 1440,
+      "peakMin": 211,
+      "peakCount": 209,
+      "calls": 296,
+      "wait8": 114,
+      "wait48": 45
+    },
+    {
+      "date": "2026-06-02",
+      "baseUtcSec": 1780358400,
+      "durationMin": 1440,
+      "peakMin": 260,
+      "peakCount": 206,
+      "calls": 288,
+      "wait8": 110,
+      "wait48": 42
+    },
+    {
+      "date": "2026-06-03",
+      "baseUtcSec": 1780444800,
+      "durationMin": 1440,
+      "peakMin": 131,
+      "peakCount": 205,
+      "calls": 279,
+      "wait8": 109,
+      "wait48": 37
+    },
+    {
+      "date": "2026-06-04",
+      "baseUtcSec": 1780531200,
+      "durationMin": 1440,
+      "peakMin": 603,
+      "peakCount": 202,
+      "calls": 274,
+      "wait8": 109,
+      "wait48": 38
+    },
+    {
+      "date": "2026-06-05",
+      "baseUtcSec": 1780617600,
+      "durationMin": 1440,
+      "peakMin": 245,
+      "peakCount": 204,
+      "calls": 293,
+      "wait8": 116,
+      "wait48": 43
+    },
+    {
+      "date": "2026-06-06",
+      "baseUtcSec": 1780704000,
+      "durationMin": 1440,
+      "peakMin": 143,
+      "peakCount": 195,
+      "calls": 279,
+      "wait8": 116,
+      "wait48": 39
+    },
+    {
+      "date": "2026-06-07",
+      "baseUtcSec": 1780790400,
+      "durationMin": 1440,
+      "peakMin": 261,
+      "peakCount": 186,
+      "calls": 263,
+      "wait8": 105,
+      "wait48": 38
+    },
+    {
+      "date": "2026-06-08",
+      "baseUtcSec": 1780876800,
+      "durationMin": 1440,
+      "peakMin": 420,
+      "peakCount": 191,
+      "calls": 263,
+      "wait8": 109,
+      "wait48": 40
+    },
+    {
+      "date": "2026-06-09",
+      "baseUtcSec": 1780963200,
+      "durationMin": 1440,
+      "peakMin": 739,
+      "peakCount": 186,
+      "calls": 267,
+      "wait8": 110,
+      "wait48": 40
+    },
+    {
+      "date": "2026-06-10",
+      "baseUtcSec": 1781049600,
+      "durationMin": 1440,
+      "peakMin": 274,
+      "peakCount": 204,
+      "calls": 280,
+      "wait8": 113,
+      "wait48": 46
+    },
+    {
+      "date": "2026-06-11",
+      "baseUtcSec": 1781136000,
+      "durationMin": 1440,
+      "peakMin": 342,
+      "peakCount": 199,
+      "calls": 277,
+      "wait8": 116,
+      "wait48": 47
+    },
+    {
+      "date": "2026-06-12",
+      "baseUtcSec": 1781222400,
+      "durationMin": 1440,
+      "peakMin": 490,
+      "peakCount": 204,
+      "calls": 292,
+      "wait8": 121,
+      "wait48": 45
+    },
+    {
+      "date": "2026-06-13",
+      "baseUtcSec": 1781308800,
+      "durationMin": 1440,
+      "peakMin": 157,
+      "peakCount": 196,
+      "calls": 272,
+      "wait8": 109,
+      "wait48": 45
+    },
+    {
+      "date": "2026-06-14",
+      "baseUtcSec": 1781395200,
+      "durationMin": 1440,
+      "peakMin": 323,
+      "peakCount": 198,
+      "calls": 290,
+      "wait8": 121,
+      "wait48": 47
+    },
+    {
+      "date": "2026-06-15",
+      "baseUtcSec": 1781481600,
+      "durationMin": 1440,
+      "peakMin": 147,
+      "peakCount": 201,
+      "calls": 273,
+      "wait8": 119,
+      "wait48": 47
+    },
+    {
+      "date": "2026-06-16",
+      "baseUtcSec": 1781568000,
+      "durationMin": 1440,
+      "peakMin": 307,
+      "peakCount": 210,
+      "calls": 276,
+      "wait8": 112,
+      "wait48": 55
+    },
+    {
+      "date": "2026-06-17",
+      "baseUtcSec": 1781654400,
+      "durationMin": 1440,
+      "peakMin": 188,
+      "peakCount": 194,
+      "calls": 284,
+      "wait8": 113,
+      "wait48": 55
+    },
+    {
+      "date": "2026-06-18",
+      "baseUtcSec": 1781740800,
+      "durationMin": 1440,
+      "peakMin": 311,
+      "peakCount": 190,
+      "calls": 268,
+      "wait8": 105,
+      "wait48": 49
+    },
+    {
+      "date": "2026-06-19",
+      "baseUtcSec": 1781827200,
+      "durationMin": 1440,
+      "peakMin": 209,
+      "peakCount": 195,
+      "calls": 277,
+      "wait8": 119,
+      "wait48": 52
+    },
+    {
+      "date": "2026-06-20",
+      "baseUtcSec": 1781913600,
+      "durationMin": 1440,
+      "peakMin": 476,
+      "peakCount": 215,
+      "calls": 294,
+      "wait8": 123,
+      "wait48": 62
+    },
+    {
+      "date": "2026-06-21",
+      "baseUtcSec": 1782000000,
+      "durationMin": 1440,
+      "peakMin": 396,
+      "peakCount": 207,
+      "calls": 286,
+      "wait8": 122,
+      "wait48": 63
+    },
+    {
+      "date": "2026-06-22",
+      "baseUtcSec": 1782086400,
+      "durationMin": 1440,
+      "peakMin": 881,
+      "peakCount": 197,
+      "calls": 279,
+      "wait8": 126,
+      "wait48": 65
+    },
+    {
+      "date": "2026-06-23",
+      "baseUtcSec": 1782172800,
+      "durationMin": 1440,
+      "peakMin": 818,
+      "peakCount": 219,
+      "calls": 284,
+      "wait8": 129,
+      "wait48": 60
+    },
+    {
+      "date": "2026-06-24",
+      "baseUtcSec": 1782259200,
+      "durationMin": 1440,
+      "peakMin": 223,
+      "peakCount": 206,
+      "calls": 287,
+      "wait8": 133,
+      "wait48": 70
+    },
+    {
+      "date": "2026-06-25",
+      "baseUtcSec": 1782345600,
+      "durationMin": 1440,
+      "peakMin": 395,
+      "peakCount": 219,
+      "calls": 289,
+      "wait8": 124,
+      "wait48": 67
+    },
+    {
+      "date": "2026-06-26",
+      "baseUtcSec": 1782432000,
+      "durationMin": 1440,
+      "peakMin": 982,
+      "peakCount": 213,
+      "calls": 297,
+      "wait8": 132,
+      "wait48": 67
+    },
+    {
+      "date": "2026-06-27",
+      "baseUtcSec": 1782518400,
+      "durationMin": 1440,
+      "peakMin": 92,
+      "peakCount": 203,
+      "calls": 287,
+      "wait8": 128,
+      "wait48": 67
+    },
+    {
+      "date": "2026-06-28",
+      "baseUtcSec": 1782604800,
+      "durationMin": 1440,
+      "peakMin": 775,
+      "peakCount": 197,
+      "calls": 275,
+      "wait8": 128,
+      "wait48": 70
+    },
+    {
+      "date": "2026-06-29",
+      "baseUtcSec": 1782691200,
+      "durationMin": 1440,
+      "peakMin": 1052,
+      "peakCount": 198,
+      "calls": 272,
+      "wait8": 133,
+      "wait48": 73
+    },
+    {
+      "date": "2026-06-30",
+      "baseUtcSec": 1782777600,
+      "durationMin": 1440,
+      "peakMin": 266,
+      "peakCount": 208,
+      "calls": 291,
+      "wait8": 141,
+      "wait48": 84
+    },
+    {
+      "date": "2026-07-01",
+      "baseUtcSec": 1782864000,
+      "durationMin": 1440,
+      "peakMin": 207,
+      "peakCount": 197,
+      "calls": 279,
+      "wait8": 132,
+      "wait48": 77
+    },
+    {
+      "date": "2026-07-02",
+      "baseUtcSec": 1782950400,
+      "durationMin": 1440,
+      "peakMin": 317,
+      "peakCount": 196,
+      "calls": 266,
+      "wait8": 123,
+      "wait48": 66
+    },
+    {
+      "date": "2026-07-03",
+      "baseUtcSec": 1783036800,
+      "durationMin": 1440,
+      "peakMin": 374,
+      "peakCount": 186,
+      "calls": 279,
+      "wait8": 134,
+      "wait48": 68
+    },
+    {
+      "date": "2026-07-04",
+      "baseUtcSec": 1783123200,
+      "durationMin": 1440,
+      "peakMin": 177,
+      "peakCount": 191,
+      "calls": 274,
+      "wait8": 132,
+      "wait48": 62
+    },
+    {
+      "date": "2026-07-05",
+      "baseUtcSec": 1783209600,
+      "durationMin": 1440,
+      "peakMin": 110,
+      "peakCount": 211,
+      "calls": 288,
+      "wait8": 131,
+      "wait48": 67
+    },
+    {
+      "date": "2026-07-06",
+      "baseUtcSec": 1783296000,
+      "durationMin": 1440,
+      "peakMin": 348,
+      "peakCount": 197,
+      "calls": 271,
+      "wait8": 143,
+      "wait48": 67
+    },
+    {
+      "date": "2026-07-07",
+      "baseUtcSec": 1783382400,
+      "durationMin": 1440,
+      "peakMin": 519,
+      "peakCount": 204,
+      "calls": 268,
+      "wait8": 141,
+      "wait48": 65
+    },
+    {
+      "date": "2026-07-08",
+      "baseUtcSec": 1783468800,
+      "durationMin": 1440,
+      "peakMin": 725,
+      "peakCount": 202,
+      "calls": 274,
+      "wait8": 140,
+      "wait48": 73
+    },
+    {
+      "date": "2026-07-09",
+      "baseUtcSec": 1783555200,
+      "durationMin": 1440,
+      "peakMin": 467,
+      "peakCount": 195,
+      "calls": 277,
+      "wait8": 145,
+      "wait48": 75
+    },
+    {
+      "date": "2026-07-10",
+      "baseUtcSec": 1783641600,
+      "durationMin": 1440,
+      "peakMin": 1045,
+      "peakCount": 198,
+      "calls": 277,
+      "wait8": 142,
+      "wait48": 70
+    },
+    {
+      "date": "2026-07-11",
+      "baseUtcSec": 1783728000,
+      "durationMin": 1440,
+      "peakMin": 1325,
+      "peakCount": 212,
+      "calls": 304,
+      "wait8": 152,
+      "wait48": 79
+    },
+    {
+      "date": "2026-07-12",
+      "baseUtcSec": 1783814400,
+      "durationMin": 1440,
+      "peakMin": 278,
+      "peakCount": 218,
+      "calls": 301,
+      "wait8": 156,
+      "wait48": 86
+    },
+    {
+      "date": "2026-07-13",
+      "baseUtcSec": 1783900800,
+      "durationMin": 1440,
+      "peakMin": 105,
+      "peakCount": 253,
+      "calls": 315,
+      "wait8": 156,
+      "wait48": 83
+    },
+    {
+      "date": "2026-07-14",
+      "baseUtcSec": 1783987200,
+      "durationMin": 1440,
+      "peakMin": 310,
+      "peakCount": 217,
+      "calls": 295,
+      "wait8": 163,
+      "wait48": 94
+    },
+    {
+      "date": "2026-07-15",
+      "baseUtcSec": 1784073600,
+      "durationMin": 1440,
+      "peakMin": 197,
+      "peakCount": 223,
+      "calls": 306,
+      "wait8": 164,
+      "wait48": 89
+    },
+    {
+      "date": "2026-07-16",
+      "baseUtcSec": 1784160000,
+      "durationMin": 1440,
+      "peakMin": 297,
+      "peakCount": 217,
+      "calls": 278,
+      "wait8": 156,
+      "wait48": 78
+    },
+    {
+      "date": "2026-07-17",
+      "baseUtcSec": 1784246400,
+      "durationMin": 1440,
+      "peakMin": 294,
+      "peakCount": 222,
+      "calls": 304,
+      "wait8": 157,
+      "wait48": 74
+    },
+    {
+      "date": "2026-07-18",
+      "baseUtcSec": 1784332800,
+      "durationMin": 1440,
+      "peakMin": 79,
+      "peakCount": 195,
+      "calls": 201,
+      "wait8": 125,
+      "wait48": 61
+    },
+    {
+      "date": "2026-07-19",
+      "baseUtcSec": 1784419200,
+      "durationMin": 1440,
+      "peakMin": 487,
+      "peakCount": 210,
+      "calls": 287,
+      "wait8": 159,
+      "wait48": 81
+    },
+    {
+      "date": "2026-07-20",
+      "baseUtcSec": 1784505600,
+      "durationMin": 1440,
+      "peakMin": 561,
+      "peakCount": 200,
+      "calls": 287,
+      "wait8": 153,
+      "wait48": 80
+    },
+    {
+      "date": "2026-08-02",
+      "baseUtcSec": 1785628800,
+      "durationMin": 1440,
+      "peakMin": 390,
+      "peakCount": 222,
+      "calls": 306,
+      "wait8": 55,
+      "wait48": 0
+    },
+    {
+      "date": "2026-08-03",
+      "baseUtcSec": 1785715200,
+      "durationMin": 1440,
+      "peakMin": 273,
+      "peakCount": 216,
+      "calls": 287,
+      "wait8": 78,
+      "wait48": 2
+    },
+    {
+      "date": "2026-08-04",
+      "baseUtcSec": 1785801600,
+      "durationMin": 1440,
+      "peakMin": 844,
+      "peakCount": 223,
+      "calls": 306,
+      "wait8": 79,
+      "wait48": 16
+    },
+    {
+      "date": "2026-08-05",
+      "baseUtcSec": 1785888000,
+      "durationMin": 1440,
+      "peakMin": 245,
+      "peakCount": 229,
+      "calls": 324,
+      "wait8": 90,
+      "wait48": 24
+    },
+    {
+      "date": "2026-08-06",
+      "baseUtcSec": 1785974400,
+      "durationMin": 1440,
+      "peakMin": 406,
+      "peakCount": 220,
+      "calls": 266,
+      "wait8": 82,
+      "wait48": 23
+    },
+    {
+      "date": "2026-08-07",
+      "baseUtcSec": 1786060800,
+      "durationMin": 1440,
+      "peakMin": 687,
+      "peakCount": 214,
+      "calls": 260,
+      "wait8": 96,
+      "wait48": 28
+    },
+    {
+      "date": "2026-08-08",
+      "baseUtcSec": 1786147200,
+      "durationMin": 1440,
+      "peakMin": 300,
+      "peakCount": 210,
+      "calls": 255,
+      "wait8": 81,
+      "wait48": 23
+    },
+    {
+      "date": "2026-08-09",
+      "baseUtcSec": 1786233600,
+      "durationMin": 1440,
+      "peakMin": 1296,
+      "peakCount": 210,
+      "calls": 256,
+      "wait8": 81,
+      "wait48": 24
+    },
+    {
+      "date": "2026-08-10",
+      "baseUtcSec": 1786320000,
+      "durationMin": 1440,
+      "peakMin": 419,
+      "peakCount": 218,
+      "calls": 301,
+      "wait8": 101,
+      "wait48": 29
+    },
+    {
+      "date": "2026-08-11",
+      "baseUtcSec": 1786406400,
+      "durationMin": 1440,
+      "peakMin": 229,
+      "peakCount": 219,
+      "calls": 291,
+      "wait8": 106,
+      "wait48": 37
+    },
+    {
+      "date": "2026-08-12",
+      "baseUtcSec": 1786492800,
+      "durationMin": 1440,
+      "peakMin": 248,
+      "peakCount": 228,
+      "calls": 288,
+      "wait8": 109,
+      "wait48": 40
+    },
+    {
+      "date": "2026-08-13",
+      "baseUtcSec": 1786579200,
+      "durationMin": 1440,
+      "peakMin": 1328,
+      "peakCount": 212,
+      "calls": 306,
+      "wait8": 108,
+      "wait48": 36
+    },
+    {
+      "date": "2026-08-14",
+      "baseUtcSec": 1786665600,
+      "durationMin": 1440,
+      "peakMin": 433,
+      "peakCount": 221,
+      "calls": 297,
+      "wait8": 117,
+      "wait48": 36
+    },
+    {
+      "date": "2026-08-15",
+      "baseUtcSec": 1786752000,
+      "durationMin": 1440,
+      "peakMin": 629,
+      "peakCount": 228,
+      "calls": 318,
+      "wait8": 107,
+      "wait48": 38
+    },
+    {
+      "date": "2026-08-16",
+      "baseUtcSec": 1786838400,
+      "durationMin": 1440,
+      "peakMin": 543,
+      "peakCount": 236,
+      "calls": 320,
+      "wait8": 109,
+      "wait48": 49
+    },
+    {
+      "date": "2026-08-17",
+      "baseUtcSec": 1786924800,
+      "durationMin": 1440,
+      "peakMin": 309,
+      "peakCount": 222,
+      "calls": 301,
+      "wait8": 101,
+      "wait48": 46
+    },
+    {
+      "date": "2026-08-18",
+      "baseUtcSec": 1787011200,
+      "durationMin": 1440,
+      "peakMin": 755,
+      "peakCount": 209,
+      "calls": 292,
+      "wait8": 103,
+      "wait48": 49
+    },
+    {
+      "date": "2026-08-19",
+      "baseUtcSec": 1787097600,
+      "durationMin": 1440,
+      "peakMin": 608,
+      "peakCount": 231,
+      "calls": 302,
+      "wait8": 111,
+      "wait48": 51
+    },
+    {
+      "date": "2026-08-20",
+      "baseUtcSec": 1787184000,
+      "durationMin": 1440,
+      "peakMin": 477,
+      "peakCount": 235,
+      "calls": 308,
+      "wait8": 115,
+      "wait48": 51
+    },
+    {
+      "date": "2026-08-21",
+      "baseUtcSec": 1787270400,
+      "durationMin": 1440,
+      "peakMin": 273,
+      "peakCount": 225,
+      "calls": 311,
+      "wait8": 124,
+      "wait48": 52
+    },
+    {
+      "date": "2026-08-22",
+      "baseUtcSec": 1787356800,
+      "durationMin": 1440,
+      "peakMin": 789,
+      "peakCount": 209,
+      "calls": 298,
+      "wait8": 109,
+      "wait48": 49
+    },
+    {
+      "date": "2026-08-23",
+      "baseUtcSec": 1787443200,
+      "durationMin": 1440,
+      "peakMin": 236,
+      "peakCount": 216,
+      "calls": 296,
+      "wait8": 114,
+      "wait48": 50
+    },
+    {
+      "date": "2026-08-24",
+      "baseUtcSec": 1787529600,
+      "durationMin": 1440,
+      "peakMin": 335,
+      "peakCount": 199,
+      "calls": 294,
+      "wait8": 115,
+      "wait48": 46
+    },
+    {
+      "date": "2026-08-25",
+      "baseUtcSec": 1787616000,
+      "durationMin": 1440,
+      "peakMin": 10,
+      "peakCount": 181,
+      "calls": 188,
+      "wait8": 85,
+      "wait48": 38
+    },
+    {
+      "date": "2026-08-27",
+      "baseUtcSec": 1787788800,
+      "durationMin": 1440,
+      "peakMin": 367,
+      "peakCount": 191,
+      "calls": 269,
+      "wait8": 39,
+      "wait48": 0
+    },
+    {
+      "date": "2026-08-28",
+      "baseUtcSec": 1787875200,
+      "durationMin": 1440,
+      "peakMin": 364,
+      "peakCount": 208,
+      "calls": 282,
+      "wait8": 59,
+      "wait48": 0
+    },
+    {
+      "date": "2026-08-29",
+      "baseUtcSec": 1787961600,
+      "durationMin": 1440,
+      "peakMin": 292,
+      "peakCount": 200,
+      "calls": 281,
+      "wait8": 59,
+      "wait48": 10
+    },
+    {
+      "date": "2026-08-30",
+      "baseUtcSec": 1788048000,
+      "durationMin": 1440,
+      "peakMin": 427,
+      "peakCount": 207,
+      "calls": 281,
+      "wait8": 73,
+      "wait48": 24
+    },
+    {
+      "date": "2026-08-31",
+      "baseUtcSec": 1788134400,
+      "durationMin": 1440,
+      "peakMin": 305,
+      "peakCount": 209,
+      "calls": 292,
+      "wait8": 72,
+      "wait48": 23
+    },
+    {
+      "date": "2026-09-01",
+      "baseUtcSec": 1788220800,
+      "durationMin": 1440,
+      "peakMin": 314,
+      "peakCount": 188,
+      "calls": 268,
+      "wait8": 80,
+      "wait48": 26
+    },
+    {
+      "date": "2026-09-02",
+      "baseUtcSec": 1788307200,
+      "durationMin": 1440,
+      "peakMin": 206,
+      "peakCount": 189,
+      "calls": 261,
+      "wait8": 81,
+      "wait48": 29
+    },
+    {
+      "date": "2026-09-03",
+      "baseUtcSec": 1788393600,
+      "durationMin": 1440,
+      "peakMin": 851,
+      "peakCount": 195,
+      "calls": 263,
+      "wait8": 83,
+      "wait48": 33
+    },
+    {
+      "date": "2026-09-04",
+      "baseUtcSec": 1788480000,
+      "durationMin": 1440,
+      "peakMin": 720,
+      "peakCount": 194,
+      "calls": 264,
+      "wait8": 86,
+      "wait48": 32
+    },
+    {
+      "date": "2026-09-05",
+      "baseUtcSec": 1788566400,
+      "durationMin": 1440,
+      "peakMin": 611,
+      "peakCount": 186,
+      "calls": 265,
+      "wait8": 81,
+      "wait48": 29
+    },
+    {
+      "date": "2026-09-06",
+      "baseUtcSec": 1788652800,
+      "durationMin": 1440,
+      "peakMin": 236,
+      "peakCount": 190,
+      "calls": 270,
+      "wait8": 87,
+      "wait48": 33
+    },
+    {
+      "date": "2026-09-07",
+      "baseUtcSec": 1788739200,
+      "durationMin": 1440,
+      "peakMin": 355,
+      "peakCount": 187,
+      "calls": 235,
+      "wait8": 82,
+      "wait48": 36
+    },
+    {
+      "date": "2026-09-08",
+      "baseUtcSec": 1788825600,
+      "durationMin": 1440,
+      "peakMin": 1268,
+      "peakCount": 202,
+      "calls": 270,
+      "wait8": 96,
+      "wait48": 34
+    },
+    {
+      "date": "2026-09-09",
+      "baseUtcSec": 1788912000,
+      "durationMin": 1440,
+      "peakMin": 1180,
+      "peakCount": 219,
+      "calls": 318,
+      "wait8": 111,
+      "wait48": 43
+    },
+    {
+      "date": "2026-09-10",
+      "baseUtcSec": 1788998400,
+      "durationMin": 1440,
+      "peakMin": 213,
+      "peakCount": 223,
+      "calls": 303,
+      "wait8": 108,
+      "wait48": 41
+    },
+    {
+      "date": "2026-09-11",
+      "baseUtcSec": 1789084800,
+      "durationMin": 1440,
+      "peakMin": 174,
+      "peakCount": 224,
+      "calls": 300,
+      "wait8": 112,
+      "wait48": 43
+    },
+    {
+      "date": "2026-09-12",
+      "baseUtcSec": 1789171200,
+      "durationMin": 1440,
+      "peakMin": 362,
+      "peakCount": 224,
+      "calls": 302,
+      "wait8": 110,
+      "wait48": 47
+    },
+    {
+      "date": "2026-09-13",
+      "baseUtcSec": 1789257600,
+      "durationMin": 1440,
+      "peakMin": 343,
+      "peakCount": 226,
+      "calls": 294,
+      "wait8": 109,
+      "wait48": 49
+    },
+    {
+      "date": "2026-09-14",
+      "baseUtcSec": 1789344000,
+      "durationMin": 1440,
+      "peakMin": 210,
+      "peakCount": 212,
+      "calls": 293,
+      "wait8": 106,
+      "wait48": 53
+    },
+    {
+      "date": "2026-09-15",
+      "baseUtcSec": 1789430400,
+      "durationMin": 1440,
+      "peakMin": 442,
+      "peakCount": 210,
+      "calls": 289,
+      "wait8": 113,
+      "wait48": 52
+    },
+    {
+      "date": "2026-09-16",
+      "baseUtcSec": 1789516800,
+      "durationMin": 1440,
+      "peakMin": 850,
+      "peakCount": 200,
+      "calls": 279,
+      "wait8": 113,
+      "wait48": 50
+    },
+    {
+      "date": "2026-09-17",
+      "baseUtcSec": 1789603200,
+      "durationMin": 1440,
+      "peakMin": 143,
+      "peakCount": 202,
+      "calls": 262,
+      "wait8": 105,
+      "wait48": 51
+    },
+    {
+      "date": "2026-09-18",
+      "baseUtcSec": 1789689600,
+      "durationMin": 1440,
+      "peakMin": 538,
+      "peakCount": 202,
+      "calls": 270,
+      "wait8": 97,
+      "wait48": 49
+    },
+    {
+      "date": "2026-09-19",
+      "baseUtcSec": 1789776000,
+      "durationMin": 1440,
+      "peakMin": 824,
+      "peakCount": 203,
+      "calls": 298,
+      "wait8": 108,
+      "wait48": 49
+    },
+    {
+      "date": "2026-09-20",
+      "baseUtcSec": 1789862400,
+      "durationMin": 1440,
+      "peakMin": 213,
+      "peakCount": 195,
+      "calls": 282,
+      "wait8": 116,
+      "wait48": 52
+    },
+    {
+      "date": "2026-09-21",
+      "baseUtcSec": 1789948800,
+      "durationMin": 1440,
+      "peakMin": 766,
+      "peakCount": 223,
+      "calls": 313,
+      "wait8": 130,
+      "wait48": 60
+    },
+    {
+      "date": "2026-09-22",
+      "baseUtcSec": 1790035200,
+      "durationMin": 1440,
+      "peakMin": 420,
+      "peakCount": 226,
+      "calls": 327,
+      "wait8": 139,
+      "wait48": 65
+    },
+    {
+      "date": "2026-09-23",
+      "baseUtcSec": 1790121600,
+      "durationMin": 1440,
+      "peakMin": 785,
+      "peakCount": 243,
+      "calls": 320,
+      "wait8": 148,
+      "wait48": 67
+    },
+    {
+      "date": "2026-09-24",
+      "baseUtcSec": 1790208000,
+      "durationMin": 1440,
+      "peakMin": 451,
+      "peakCount": 229,
+      "calls": 307,
+      "wait8": 147,
+      "wait48": 63
+    },
+    {
+      "date": "2026-09-25",
+      "baseUtcSec": 1790294400,
+      "durationMin": 1440,
+      "peakMin": 1050,
+      "peakCount": 241,
+      "calls": 322,
+      "wait8": 154,
+      "wait48": 61
+    },
+    {
+      "date": "2026-09-26",
+      "baseUtcSec": 1790380800,
+      "durationMin": 1440,
+      "peakMin": 213,
+      "peakCount": 237,
+      "calls": 331,
+      "wait8": 157,
+      "wait48": 61
+    },
+    {
+      "date": "2026-09-27",
+      "baseUtcSec": 1790467200,
+      "durationMin": 1440,
+      "peakMin": 568,
+      "peakCount": 237,
+      "calls": 319,
+      "wait8": 155,
+      "wait48": 61
+    },
+    {
+      "date": "2026-09-28",
+      "baseUtcSec": 1790553600,
+      "durationMin": 1440,
+      "peakMin": 577,
+      "peakCount": 244,
+      "calls": 342,
+      "wait8": 156,
+      "wait48": 66
+    },
+    {
+      "date": "2026-09-29",
+      "baseUtcSec": 1790640000,
+      "durationMin": 1440,
+      "peakMin": 665,
+      "peakCount": 257,
+      "calls": 353,
+      "wait8": 175,
+      "wait48": 79
+    },
+    {
+      "date": "2026-09-30",
+      "baseUtcSec": 1790726400,
+      "durationMin": 1440,
+      "peakMin": 460,
+      "peakCount": 248,
+      "calls": 336,
+      "wait8": 171,
+      "wait48": 68
+    },
+    {
+      "date": "2026-10-01",
+      "baseUtcSec": 1790812800,
+      "durationMin": 1440,
+      "peakMin": 414,
+      "peakCount": 263,
+      "calls": 343,
+      "wait8": 159,
+      "wait48": 72
+    },
+    {
+      "date": "2026-10-02",
+      "baseUtcSec": 1790899200,
+      "durationMin": 1440,
+      "peakMin": 373,
+      "peakCount": 252,
+      "calls": 324,
+      "wait8": 154,
+      "wait48": 70
+    },
+    {
+      "date": "2026-10-03",
+      "baseUtcSec": 1790985600,
+      "durationMin": 1440,
+      "peakMin": 776,
+      "peakCount": 235,
+      "calls": 317,
+      "wait8": 144,
+      "wait48": 69
+    },
+    {
+      "date": "2026-10-04",
+      "baseUtcSec": 1791072000,
+      "durationMin": 1440,
+      "peakMin": 1276,
+      "peakCount": 235,
+      "calls": 317,
+      "wait8": 135,
+      "wait48": 63
+    },
+    {
+      "date": "2026-10-05",
+      "baseUtcSec": 1791158400,
+      "durationMin": 1440,
+      "peakMin": 794,
+      "peakCount": 254,
+      "calls": 333,
+      "wait8": 149,
+      "wait48": 70
+    },
+    {
+      "date": "2026-10-06",
+      "baseUtcSec": 1791244800,
+      "durationMin": 1440,
+      "peakMin": 344,
+      "peakCount": 241,
+      "calls": 321,
+      "wait8": 147,
+      "wait48": 72
+    },
+    {
+      "date": "2026-10-07",
+      "baseUtcSec": 1791331200,
+      "durationMin": 1440,
+      "peakMin": 536,
+      "peakCount": 226,
+      "calls": 320,
+      "wait8": 154,
+      "wait48": 79
+    },
+    {
+      "date": "2026-10-08",
+      "baseUtcSec": 1791417600,
+      "durationMin": 1440,
+      "peakMin": 220,
+      "peakCount": 239,
+      "calls": 313,
+      "wait8": 151,
+      "wait48": 74
+    },
+    {
+      "date": "2026-10-09",
+      "baseUtcSec": 1791504000,
+      "durationMin": 1440,
+      "peakMin": 159,
+      "peakCount": 229,
+      "calls": 313,
+      "wait8": 145,
+      "wait48": 74
+    },
+    {
+      "date": "2026-10-10",
+      "baseUtcSec": 1791590400,
+      "durationMin": 1440,
+      "peakMin": 823,
+      "peakCount": 247,
+      "calls": 319,
+      "wait8": 146,
+      "wait48": 77
+    },
+    {
+      "date": "2026-10-11",
+      "baseUtcSec": 1791676800,
+      "durationMin": 1440,
+      "peakMin": 396,
+      "peakCount": 245,
+      "calls": 326,
+      "wait8": 166,
+      "wait48": 81
+    },
+    {
+      "date": "2026-10-12",
+      "baseUtcSec": 1791763200,
+      "durationMin": 1440,
+      "peakMin": 779,
+      "peakCount": 239,
+      "calls": 334,
+      "wait8": 155,
+      "wait48": 71
+    },
+    {
+      "date": "2026-10-13",
+      "baseUtcSec": 1791849600,
+      "durationMin": 1440,
+      "peakMin": 347,
+      "peakCount": 233,
+      "calls": 322,
+      "wait8": 160,
+      "wait48": 84
+    },
+    {
+      "date": "2026-10-14",
+      "baseUtcSec": 1791936000,
+      "durationMin": 1440,
+      "peakMin": 309,
+      "peakCount": 227,
+      "calls": 305,
+      "wait8": 159,
+      "wait48": 84
+    },
+    {
+      "date": "2026-10-15",
+      "baseUtcSec": 1792022400,
+      "durationMin": 1440,
+      "peakMin": 520,
+      "peakCount": 222,
+      "calls": 304,
+      "wait8": 149,
+      "wait48": 78
+    },
+    {
+      "date": "2026-10-16",
+      "baseUtcSec": 1792108800,
+      "durationMin": 1440,
+      "peakMin": 554,
+      "peakCount": 247,
+      "calls": 326,
+      "wait8": 147,
+      "wait48": 80
+    },
+    {
+      "date": "2026-10-17",
+      "baseUtcSec": 1792195200,
+      "durationMin": 1440,
+      "peakMin": 0,
+      "peakCount": 0,
+      "calls": 0,
+      "wait8": 0,
+      "wait48": 0
+    },
+    {
+      "date": "2026-10-18",
+      "baseUtcSec": 1792281600,
+      "durationMin": 1440,
+      "peakMin": 0,
+      "peakCount": 0,
+      "calls": 0,
+      "wait8": 0,
+      "wait48": 0
+    },
+    {
+      "date": "2026-10-19",
+      "baseUtcSec": 1792368000,
+      "durationMin": 1440,
+      "peakMin": 734,
+      "peakCount": 236,
+      "calls": 300,
+      "wait8": 149,
+      "wait48": 77
+    },
+    {
+      "date": "2026-10-20",
+      "baseUtcSec": 1792454400,
+      "durationMin": 1440,
+      "peakMin": 911,
+      "peakCount": 247,
+      "calls": 328,
+      "wait8": 167,
+      "wait48": 78
+    },
+    {
+      "date": "2026-10-21",
+      "baseUtcSec": 1792540800,
+      "durationMin": 1440,
+      "peakMin": 901,
+      "peakCount": 250,
+      "calls": 325,
+      "wait8": 166,
+      "wait48": 80
+    },
+    {
+      "date": "2026-10-22",
+      "baseUtcSec": 1792627200,
+      "durationMin": 1440,
+      "peakMin": 256,
+      "peakCount": 273,
+      "calls": 335,
+      "wait8": 167,
+      "wait48": 82
+    },
+    {
+      "date": "2026-10-23",
+      "baseUtcSec": 1792713600,
+      "durationMin": 1440,
+      "peakMin": 854,
+      "peakCount": 238,
+      "calls": 330,
+      "wait8": 169,
+      "wait48": 78
+    },
+    {
+      "date": "2026-10-24",
+      "baseUtcSec": 1792800000,
+      "durationMin": 1440,
+      "peakMin": 401,
+      "peakCount": 220,
+      "calls": 319,
+      "wait8": 150,
+      "wait48": 76
+    },
+    {
+      "date": "2026-10-25",
+      "baseUtcSec": 1792886400,
+      "durationMin": 1440,
+      "peakMin": 134,
+      "peakCount": 213,
+      "calls": 302,
+      "wait8": 152,
+      "wait48": 73
+    },
+    {
+      "date": "2026-10-26",
+      "baseUtcSec": 1792972800,
+      "durationMin": 1440,
+      "peakMin": 474,
+      "peakCount": 209,
+      "calls": 277,
+      "wait8": 131,
+      "wait48": 69
+    },
+    {
+      "date": "2026-10-27",
+      "baseUtcSec": 1793059200,
+      "durationMin": 1440,
+      "peakMin": 196,
+      "peakCount": 200,
+      "calls": 273,
+      "wait8": 127,
+      "wait48": 73
+    },
+    {
+      "date": "2026-10-28",
+      "baseUtcSec": 1793145600,
+      "durationMin": 1440,
+      "peakMin": 290,
+      "peakCount": 198,
+      "calls": 280,
+      "wait8": 131,
+      "wait48": 74
+    },
+    {
+      "date": "2026-10-29",
+      "baseUtcSec": 1793232000,
+      "durationMin": 1440,
+      "peakMin": 420,
+      "peakCount": 206,
+      "calls": 289,
+      "wait8": 135,
+      "wait48": 75
+    },
+    {
+      "date": "2026-10-30",
+      "baseUtcSec": 1793318400,
+      "durationMin": 1440,
+      "peakMin": 745,
+      "peakCount": 206,
+      "calls": 273,
+      "wait8": 130,
+      "wait48": 72
+    },
+    {
+      "date": "2026-10-31",
+      "baseUtcSec": 1793404800,
+      "durationMin": 1440,
+      "peakMin": 593,
+      "peakCount": 214,
+      "calls": 294,
+      "wait8": 135,
+      "wait48": 75
+    },
+    {
+      "date": "2026-11-01",
+      "baseUtcSec": 1793491200,
+      "durationMin": 1440,
+      "peakMin": 557,
+      "peakCount": 202,
+      "calls": 267,
+      "wait8": 123,
+      "wait48": 70
+    },
+    {
+      "date": "2026-11-02",
+      "baseUtcSec": 1793577600,
+      "durationMin": 1440,
+      "peakMin": 624,
+      "peakCount": 201,
+      "calls": 258,
+      "wait8": 124,
+      "wait48": 67
+    },
+    {
+      "date": "2026-11-03",
+      "baseUtcSec": 1793664000,
+      "durationMin": 1440,
+      "peakMin": 620,
+      "peakCount": 217,
+      "calls": 290,
+      "wait8": 118,
+      "wait48": 60
+    },
+    {
+      "date": "2026-11-04",
+      "baseUtcSec": 1793750400,
+      "durationMin": 1440,
+      "peakMin": 879,
+      "peakCount": 225,
+      "calls": 304,
+      "wait8": 130,
+      "wait48": 57
+    },
+    {
+      "date": "2026-11-05",
+      "baseUtcSec": 1793836800,
+      "durationMin": 1440,
+      "peakMin": 520,
+      "peakCount": 225,
+      "calls": 308,
+      "wait8": 152,
+      "wait48": 75
+    },
+    {
+      "date": "2026-11-06",
+      "baseUtcSec": 1793923200,
+      "durationMin": 1440,
+      "peakMin": 798,
+      "peakCount": 219,
+      "calls": 310,
+      "wait8": 155,
+      "wait48": 73
+    },
+    {
+      "date": "2026-11-07",
+      "baseUtcSec": 1794009600,
+      "durationMin": 1440,
+      "peakMin": 401,
+      "peakCount": 232,
+      "calls": 322,
+      "wait8": 157,
+      "wait48": 76
+    },
+    {
+      "date": "2026-11-08",
+      "baseUtcSec": 1794096000,
+      "durationMin": 1440,
+      "peakMin": 350,
+      "peakCount": 223,
+      "calls": 296,
+      "wait8": 150,
+      "wait48": 73
+    },
+    {
+      "date": "2026-11-09",
+      "baseUtcSec": 1794182400,
+      "durationMin": 1440,
+      "peakMin": 731,
+      "peakCount": 230,
+      "calls": 306,
+      "wait8": 146,
+      "wait48": 81
+    },
+    {
+      "date": "2026-11-10",
+      "baseUtcSec": 1794268800,
+      "durationMin": 1440,
+      "peakMin": 585,
+      "peakCount": 259,
+      "calls": 326,
+      "wait8": 157,
+      "wait48": 88
+    }
+  ]
+}
