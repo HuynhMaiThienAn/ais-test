@@ -52,7 +52,7 @@ export const App: React.FC = () => {
   const [rate, setRate] = useState(1);
 
   const [showPorts, setShowPorts] = useState(true);
-  const [showPortBorders, setShowPortBorders] = useState(true);
+  const [showPortBorders, setShowPortBorders] = useState(false);
   const [showAtons, setShowAtons] = useState(false);
   const [showInfra, setShowInfra] = useState(false);
   const [showLabels, setShowLabels] = useState(false);
